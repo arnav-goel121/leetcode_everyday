@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Medium | 2027-01-07 | 3×, last 2026-12-31 | 0× |
+| ★★☆☆☆ Easy | Medium | 2027-01-14 | 3×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Math, Two Pointers
 
@@ -51,7 +51,8 @@ rotate 2 steps to the right: [3,99,-1,-100]
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+if k > vector size we have to take modulo for that case thats the only tricky part
+first reverse the complete array then reverse first k indices then the rest
 
 </details>
 

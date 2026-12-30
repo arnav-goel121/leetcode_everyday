@@ -86,6 +86,28 @@
       "last": "2026-12-31",
       "gap": 14,
       "next": "2027-01-14"
+    },
+    "rotate-array": {
+      "rating": null,
+      "note": "",
+      "solves": 1,
+      "reviews": 0,
+      "first": "2026-12-31",
+      "files": {
+        "solution.cpp": "cpp"
+      },
+      "id": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "level": "Medium",
+      "tags": [
+        "Array",
+        "Math",
+        "Two Pointers"
+      ],
+      "last": "2026-12-31",
+      "gap": 7,
+      "next": "2027-01-07"
     }
   },
   "recentOps": [
@@ -96,6 +118,7 @@
     "solve-2228427306",
     "cf7f818a-d46a-437d-8e16-c38412a68f23",
     "solve-2228430885",
-    "f89a28e7-339e-49f7-9d0a-6f32beec4694"
+    "f89a28e7-339e-49f7-9d0a-6f32beec4694",
+    "solve-2228483163"
   ]
 }

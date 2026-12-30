@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Easy | 2027-01-07 | 1×, last 2026-12-31 | 0× |
+| ★★★☆☆ Medium | Easy | 2027-01-07 | 1×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Dynamic Programming
 
@@ -43,7 +43,11 @@ Note that buying on day 2 and selling on day 1 is not allowed because you must b
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+You only need two things:
+1. Today's selling price.
+2. The lowest buying price encountered before today.
+profit = selling price - minimum price so far 
+using this approach helps write the code
 
 </details>
 

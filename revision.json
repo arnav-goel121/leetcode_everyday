@@ -45,8 +45,8 @@
       "next": "2027-01-14"
     },
     "best-time-to-buy-and-sell-stock": {
-      "rating": null,
-      "note": "",
+      "rating": 3,
+      "note": "You only need two things:\n1. Today's selling price.\n2. The lowest buying price encountered before today.\nprofit = selling price - minimum price so far \nusing this approach helps write the code",
       "solves": 1,
       "reviews": 0,
       "first": "2026-12-31",
@@ -71,6 +71,7 @@
     "63d9a42d-1e10-473a-974c-30c07c87daca",
     "solve-2228422848",
     "ae6135c1-4ce5-481a-8052-cea552f6b1bc",
-    "solve-2228427306"
+    "solve-2228427306",
+    "cf7f818a-d46a-437d-8e16-c38412a68f23"
   ]
 }

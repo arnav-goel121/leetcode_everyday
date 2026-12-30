@@ -43,12 +43,34 @@
       "last": "2026-12-31",
       "gap": 14,
       "next": "2027-01-14"
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "rating": null,
+      "note": "",
+      "solves": 1,
+      "reviews": 0,
+      "first": "2026-12-31",
+      "files": {
+        "solution.cpp": "cpp"
+      },
+      "id": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "level": "Easy",
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "last": "2026-12-31",
+      "gap": 7,
+      "next": "2027-01-07"
     }
   },
   "recentOps": [
     "solve-2228421824",
     "63d9a42d-1e10-473a-974c-30c07c87daca",
     "solve-2228422848",
-    "ae6135c1-4ce5-481a-8052-cea552f6b1bc"
+    "ae6135c1-4ce5-481a-8052-cea552f6b1bc",
+    "solve-2228427306"
   ]
 }

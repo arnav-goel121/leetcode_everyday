@@ -24,8 +24,8 @@
       "next": "2027-01-14"
     },
     "two-sum": {
-      "rating": null,
-      "note": "",
+      "rating": 2,
+      "note": "initially used two pointer approach but was not working for unsorted arrays so used vector<pair> to store value and index and then sorted the array then returned the stored index \n",
       "solves": 1,
       "reviews": 0,
       "first": "2026-12-31",
@@ -41,13 +41,14 @@
         "Hash Table"
       ],
       "last": "2026-12-31",
-      "gap": 7,
-      "next": "2027-01-07"
+      "gap": 14,
+      "next": "2027-01-14"
     }
   },
   "recentOps": [
     "solve-2228421824",
     "63d9a42d-1e10-473a-974c-30c07c87daca",
-    "solve-2228422848"
+    "solve-2228422848",
+    "ae6135c1-4ce5-481a-8052-cea552f6b1bc"
   ]
 }

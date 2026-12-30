@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Easy | 2027-01-07 | 1×, last 2026-12-31 | 0× |
+| ★★☆☆☆ Easy | Easy | 2027-01-14 | 1×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Hash Table
 
@@ -44,7 +44,7 @@
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+initially used two pointer approach but was not working for unsorted arrays so used vector<pair> to store value and index and then sorted the array then returned the stored index
 
 </details>
 

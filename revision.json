@@ -1,5 +1,30 @@
 {
   "version": 1,
-  "problems": {},
-  "recentOps": []
+  "problems": {
+    "contains-duplicate": {
+      "rating": null,
+      "note": "",
+      "solves": 1,
+      "reviews": 0,
+      "first": "2026-12-31",
+      "files": {
+        "solution.cpp": "cpp"
+      },
+      "id": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "level": "Easy",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "last": "2026-12-31",
+      "gap": 7,
+      "next": "2027-01-07"
+    }
+  },
+  "recentOps": [
+    "solve-2228421824"
+  ]
 }

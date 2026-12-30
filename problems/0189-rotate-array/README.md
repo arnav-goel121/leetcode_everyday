@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Medium | 2027-01-07 | 2×, last 2026-12-31 | 0× |
+| Not rated yet | Medium | 2027-01-07 | 3×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Math, Two Pointers
 

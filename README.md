@@ -9,11 +9,11 @@
 
 | Date | Problem | My difficulty |
 | --- | --- | --- |
-| 2027-01-07 | [217. Contains Duplicate](problems/0217-contains-duplicate) | Not rated yet |
+| 2027-01-14 | [217. Contains Duplicate](problems/0217-contains-duplicate) | ★★☆☆☆ Easy |
 
 ### All problems, toughest first
 
 | Problem | My difficulty | LeetCode | Topics | Note |
 | --- | --- | --- | --- | --- |
-| [217. Contains Duplicate](problems/0217-contains-duplicate) | Not rated yet | Easy | Array, Hash Table, Sorting |  |
+| [217. Contains Duplicate](problems/0217-contains-duplicate) | ★★☆☆☆ Easy | Easy | Array, Hash Table, Sorting | was trying to use frequency array it does not work then used unordered_set |
 <!-- leetcode-revision:end -->

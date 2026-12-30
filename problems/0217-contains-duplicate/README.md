@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Easy | 2027-01-07 | 1×, last 2026-12-31 | 0× |
+| ★★☆☆☆ Easy | Easy | 2027-01-14 | 1×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Hash Table, Sorting
 
@@ -43,7 +43,7 @@
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+was trying to use frequency array it does not work then used unordered_set
 
 </details>
 

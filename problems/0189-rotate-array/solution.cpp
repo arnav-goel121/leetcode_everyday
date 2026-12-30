@@ -2,7 +2,9 @@ class Solution {
 public:
     
     void rotate(vector<int>& nums, int k) {
-        int end = nums.size()-1;
+        int n = nums.size();
+        if(n==0) return;
+        int end = n-1;
         int start = 0;
         while(start <= end){
             swap(nums[start],nums[end]);

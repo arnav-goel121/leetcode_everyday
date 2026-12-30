@@ -66,8 +66,8 @@
       "next": "2027-01-07"
     },
     "maximum-subarray": {
-      "rating": null,
-      "note": "",
+      "rating": 2,
+      "note": "kadane's algorithm\nIf your previous running sum is negative, carrying it forward will only decrease your new sum.",
       "solves": 1,
       "reviews": 0,
       "first": "2026-12-31",
@@ -84,8 +84,8 @@
         "Dynamic Programming"
       ],
       "last": "2026-12-31",
-      "gap": 7,
-      "next": "2027-01-07"
+      "gap": 14,
+      "next": "2027-01-14"
     }
   },
   "recentOps": [
@@ -95,6 +95,7 @@
     "ae6135c1-4ce5-481a-8052-cea552f6b1bc",
     "solve-2228427306",
     "cf7f818a-d46a-437d-8e16-c38412a68f23",
-    "solve-2228430885"
+    "solve-2228430885",
+    "f89a28e7-339e-49f7-9d0a-6f32beec4694"
   ]
 }

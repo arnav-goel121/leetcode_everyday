@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Medium | 2027-01-07 | 1×, last 2026-12-31 | 0× |
+| ★★☆☆☆ Easy | Medium | 2027-01-14 | 1×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Divide and Conquer, Dynamic Programming
 
@@ -49,7 +49,8 @@
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+kadane's algorithm
+If your previous running sum is negative, carrying it forward will only decrease your new sum.
 
 </details>
 

@@ -131,8 +131,8 @@
       "next": "2027-01-14"
     },
     "remove-duplicates-from-sorted-array": {
-      "rating": null,
-      "note": "",
+      "rating": 2,
+      "note": "two pointer approach if initialise both pointers to zero increment j if equal if not equal increment i then swap then increment j",
       "solves": 1,
       "reviews": 0,
       "first": "2026-12-31",
@@ -148,8 +148,8 @@
         "Two Pointers"
       ],
       "last": "2026-12-31",
-      "gap": 7,
-      "next": "2027-01-07"
+      "gap": 14,
+      "next": "2027-01-14"
     }
   },
   "recentOps": [
@@ -167,6 +167,7 @@
     "c0217780-f01d-48a8-9392-34fe7a8b72ad",
     "solve-2228750197",
     "a4481bab-804f-43cd-8683-39194d89ad22",
-    "solve-2228763782"
+    "solve-2228763782",
+    "d459160f-24ca-4610-a072-24cb645c508f"
   ]
 }

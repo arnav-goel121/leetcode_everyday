@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Easy | 2027-01-07 | 1×, last 2026-12-31 | 0× |
+| ★★☆☆☆ Easy | Easy | 2027-01-14 | 1×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Two Pointers
 
@@ -65,7 +65,7 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+two pointer approach if initialise both pointers to zero increment j if equal if not equal increment i then swap then increment j
 
 </details>
 

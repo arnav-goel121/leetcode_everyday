@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Easy | 2027-01-07 | 1×, last 2026-12-31 | 0× |
+| ★★☆☆☆ Easy | Easy | 2027-01-14 | 1×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Two Pointers
 
@@ -38,7 +38,7 @@
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+was not able to interpret the two pointer approach initially used another array but the space was not optimized
 
 </details>
 

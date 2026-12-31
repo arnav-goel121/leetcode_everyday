@@ -1,0 +1,40 @@
+name: Update checklist
+
+on:
+  push:
+    branches: [main]
+    paths: [revision.json, "checklist/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# A newer solve or rating restarts the wait below, so one problem makes one commit.
+concurrency:
+  group: checklist
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      # Let the extension finish its "Solve" and "Rate" commits first.
+      - if: github.event_name == 'push'
+        run: sleep 90
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Rebuild CHECKLIST.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 checklist/build.py
+            git add CHECKLIST.md
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Update checklist"
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1

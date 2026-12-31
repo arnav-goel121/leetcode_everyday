@@ -2,7 +2,7 @@
 
 | My difficulty | LeetCode | Revise on | Solved | Revised |
 | --- | --- | --- | --- | --- |
-| Not rated yet | Medium | 2027-01-07 | 1×, last 2026-12-31 | 0× |
+| ★★★☆☆ Medium | Medium | 2027-01-07 | 1×, last 2026-12-31 | 0× |
 
 **Topics:** Array, Prefix Sum
 
@@ -40,7 +40,7 @@
 <details>
 <summary>Show note (try to recall it first)</summary>
 
-_No note yet._
+was not able to think how to calculate the product without using division in single traversal so using two loops one to calculate the prefix product other to multiply that to the suffix
 
 </details>
 

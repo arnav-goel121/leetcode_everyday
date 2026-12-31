@@ -152,8 +152,8 @@
       "next": "2027-01-14"
     },
     "product-of-array-except-self": {
-      "rating": null,
-      "note": "",
+      "rating": 3,
+      "note": "was not able to think how to calculate the product without using division in single traversal so using two loops one to calculate the prefix product other to multiply that to the suffix\n",
       "solves": 1,
       "reviews": 0,
       "first": "2026-12-31",
@@ -190,6 +190,7 @@
     "a4481bab-804f-43cd-8683-39194d89ad22",
     "solve-2228763782",
     "d459160f-24ca-4610-a072-24cb645c508f",
-    "solve-2228783812"
+    "solve-2228783812",
+    "09013130-56d0-440b-8a18-7191c3ad9bcd"
   ]
 }
